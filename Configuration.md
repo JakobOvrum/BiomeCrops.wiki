@@ -26,5 +26,11 @@ List of [[biome types|Biome Types]]. Plants in the ruleset can grow in all biome
 #### `rejectBiomeTypes`
 List of [[biome types|Biome Types]]. Plants in the ruleset can't grow in biomes with these types, even if the biomes also have a type listed in `biomeTypes`.
 
+#### `additionalBiomes`
+List of biome names. Plants in the ruleset can grow in these biomes regardless of the biomes' types. Biome names are case sensitive.
+
+#### `filterBiomes`
+List of biome names. Plants in the ruleset can't grow in these biomes regardless of of the biomes' types. Biome names are case sensitive. Plants will *not* grow in biomes listed in both `additionalBiomes` and `filterBiomes`.
+
 #### `requireDirectSunlight`
 Boolean whether or not plants in the ruleset require direct sunlight to grow. When `true`, the plant will only grow if it has direct sight of the sky, and won't grow at night.
